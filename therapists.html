@@ -90,9 +90,9 @@
         /* Why Our Team Split */
         .split-team-grid {
             display: grid;
-            grid-template-columns: 1fr 1.1fr;
+            grid-template-columns: 1.05fr 1fr;
             gap: 3.5rem;
-            align-items: stretch;
+            align-items: center;
         }
         @media (max-width: 1024px) {
             .split-team-grid {
@@ -105,36 +105,27 @@
             border-radius: var(--radius-xl);
             overflow: hidden;
             box-shadow: var(--shadow-xl);
-            height: 100%;
+            background-color: #0F172A;
             display: flex;
             flex-direction: column;
         }
         .team-img-composition img {
             width: 100%;
-            height: 100%;
-            min-height: 480px;
+            height: auto;
+            aspect-ratio: 4 / 3;
             object-fit: cover;
+            object-position: center top;
             display: block;
-            flex: 1;
         }
         .team-img-badge {
-            position: absolute;
-            bottom: 1.5rem;
-            left: 1.5rem;
-            right: 1.5rem;
-            background: rgba(15, 23, 42, 0.88);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            border-radius: var(--radius-lg);
+            position: relative;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
             padding: 1.25rem 1.5rem;
             color: #FFFFFF;
             display: flex;
             align-items: center;
             gap: 1.25rem;
-        }
-        [dir="rtl"] .team-img-badge {
-            left: 1.5rem;
-            right: 1.5rem;
         }
         .team-img-badge-icon {
             width: 48px;
@@ -878,7 +869,7 @@
     </section>
 
     <!-- =========================================================================
-         SECTION 3: WHY OUR TEAM (SPLIT TEAM IMAGE + 4 DIFFERENTIATORS)
+         SECTION 3: WHY OUR TEAM (SPLIT TEAM IMAGE + 2 DIFFERENTIATORS)
          ========================================================================= -->
     <section class="section section-alt" aria-labelledby="why-team-title">
         <div class="container">
@@ -898,7 +889,7 @@
                     </div>
                 </div>
 
-                <!-- Right Column: 4 Differentiators Stack -->
+                <!-- Right Column: 2 Differentiators Stack -->
                 <div class="fade-up">
                     <div class="section-tag"><i class="fas fa-shield-halved"></i> The RestoraCare Difference</div>
                     <h2 class="section-title" id="why-team-title">Why Patients Entrust Their Recovery to Our Team</h2>
@@ -927,28 +918,6 @@
                             <div class="differentiator-body">
                                 <h4>Doctorate-Level Board Specialization</h4>
                                 <p>Our clinicians hold advanced post-doctoral board certifications (OCS, SCS, NCS) representing the top 7% of practicing therapists nationwide.</p>
-                            </div>
-                        </div>
-
-                        <!-- Differentiator 3 -->
-                        <div class="differentiator-item">
-                            <div class="differentiator-icon">
-                                <i class="fas fa-laptop-medical"></i>
-                            </div>
-                            <div class="differentiator-body">
-                                <h4>Evidence-Based Treatment Protocols</h4>
-                                <p>We combine dry needling, computerized gait analysis, spinal decompression, and targeted manual mobilizations proven by clinical research.</p>
-                            </div>
-                        </div>
-
-                        <!-- Differentiator 4 -->
-                        <div class="differentiator-item">
-                            <div class="differentiator-icon">
-                                <i class="fas fa-users-gear"></i>
-                            </div>
-                            <div class="differentiator-body">
-                                <h4>Multidisciplinary Collaborative Reviews</h4>
-                                <p>Our clinicians conduct weekly clinical roundtables to coordinate orthopedic, neurological, and pediatric insights for every patient.</p>
                             </div>
                         </div>
 

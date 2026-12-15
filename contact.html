@@ -378,11 +378,29 @@
         }
 
         /* Section 5: Accessibility */
+        #accessibility {
+            padding: 3rem 0;
+        }
+        #accessibility .section-header {
+            margin-bottom: 1.75rem !important;
+        }
         .access-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 1.5rem;
-            margin-top: 2.5rem;
+            margin-top: 0;
+        }
+        .access-facility-media {
+            margin-top: 1.5rem;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border);
+        }
+        .access-facility-media img {
+            width: 100%;
+            height: auto;
+            display: block;
         }
         .access-item {
             background: var(--bg-card);
@@ -582,11 +600,14 @@
             .form-two-col { grid-template-columns: 1fr; gap: 0; }
             .booking-form-card { padding: 1.5rem 1.15rem; }
             .form-info-panel { padding: 1.5rem 1.15rem; }
-            .access-grid { grid-template-columns: 1fr; }
             .triage-cta-title { font-size: 1.75rem; }
             .triage-cta-actions { flex-direction: column; width: 100%; }
             .triage-cta-actions .btn { width: 100%; }
             .triage-trust-row { flex-direction: column; gap: 0.5rem; }
+        }
+
+        @media (max-width: 575px) {
+            .access-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 640px) {
@@ -909,30 +930,30 @@
                     <div class="access-item">
                         <div class="access-icon-circle"><i class="fas fa-wheelchair"></i></div>
                         <h3 class="access-title">100% ADA Step-Free</h3>
-                        <p class="access-desc">Zero stair barriers from curb-to-treatment room, power sliding doors, and wide clinical hallways.</p>
+                        <p class="access-desc">Step-free access from curb to suite with power sliding doors and wide clinic halls.</p>
                     </div>
 
                     <div class="access-item">
                         <div class="access-icon-circle"><i class="fas fa-language"></i></div>
                         <h3 class="access-title">Multilingual Care</h3>
-                        <p class="access-desc">Our medical coordinators speak English, Spanish, Cantonese, and Arabic to assist diverse patient communities.</p>
+                        <p class="access-desc">Coordinators fluent in English, Spanish, Cantonese, and Arabic support every visit.</p>
                     </div>
 
                     <div class="access-item">
                         <div class="access-icon-circle"><i class="fas fa-door-closed"></i></div>
                         <h3 class="access-title">Private Treatment Suites</h3>
-                        <p class="access-desc">Acoustically insulated private suites ensuring absolute dignity and personal confidentiality.</p>
+                        <p class="access-desc">Sound-insulated private treatment rooms ensure complete dignity and confidentiality.</p>
                     </div>
 
                     <div class="access-item">
                         <div class="access-icon-circle"><i class="fas fa-mug-hot"></i></div>
                         <h3 class="access-title">Tranquil Waiting Area</h3>
-                        <p class="access-desc">Complimentary hydration bar, soothing acoustic soundscapes, and comfortable orthopedic seating.</p>
+                        <p class="access-desc">Complimentary hydration bar, calming acoustics, and supportive orthopedic seating.</p>
                     </div>
                 </div>
 
-                <div style="margin-top: 2rem; text-align: center;">
-                    <img src="assets/images/contact-accessibility.jpg" alt="Accessible physiotherapy facility" style="max-width: 620px; width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); margin: 0 auto; display: block;" loading="lazy">
+                <div class="access-facility-media">
+                    <img src="assets/images/contact-accessibility.jpg" alt="Accessible physiotherapy facility" loading="lazy">
                 </div>
             </div>
         </section>

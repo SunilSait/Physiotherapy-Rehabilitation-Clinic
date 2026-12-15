@@ -383,16 +383,19 @@
 
         .spotlight-benefit-item {
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             gap: 0.5rem;
             font-size: 0.875rem;
             font-weight: 500;
+            line-height: 1.45;
             color: var(--text);
         }
 
         .spotlight-benefit-item i {
             color: inherit;
             font-size: 0.9rem;
+            line-height: 1;
+            margin-top: 0.18rem;
             flex-shrink: 0;
         }
 
@@ -886,9 +889,6 @@
         }
 
         @media (max-width: 768px) {
-            .services-grid {
-                grid-template-columns: 1fr;
-            }
             .spotlight-item {
                 padding: 1.25rem 1rem;
             }
@@ -918,13 +918,13 @@
                 text-align: right;
             }
             .spotlight-benefits-grid {
-                display: flex;
-                flex-direction: column;
-                align-items: flex-start;
-                width: fit-content;
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, max-content));
+                justify-content: center;
+                gap: 0.75rem 2rem;
+                width: 100%;
                 max-width: 100%;
                 margin: 0 auto;
-                gap: 0.65rem;
                 box-sizing: border-box;
             }
             .spotlight-benefit-item {
@@ -935,7 +935,8 @@
                 word-break: normal;
                 overflow-wrap: break-word;
                 font-size: 0.875rem;
-                width: 100%;
+                line-height: 1.45;
+                width: auto;
             }
             [dir="rtl"] .spotlight-benefit-item {
                 text-align: right;
@@ -965,9 +966,6 @@
                 max-width: 100%;
                 width: 100%;
             }
-            .equipment-gallery-grid {
-                grid-template-columns: 1fr;
-            }
             .cta-booking-title {
                 font-size: 2rem;
             }
@@ -981,6 +979,23 @@
             .cta-trust-row {
                 flex-direction: column;
                 gap: 0.75rem;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .equipment-gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            .spotlight-benefits-grid {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                width: fit-content;
+                max-width: 100%;
+                gap: 0.65rem;
             }
         }
 
@@ -1316,10 +1331,10 @@
 
                             <!-- Benefits List -->
                             <div class="spotlight-benefits-grid">
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Significant relief of radiating leg pain</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Reduced reliance on pain medications</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Ergonomic posture & spinal preservation</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Permanent restoration of lumbar flexibility</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Fast relief of radiating leg pain</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Reduced reliance on pain medication</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Better posture & spinal protection</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Restored lumbar mobility & strength</div>
                             </div>
 
                             <div class="spotlight-btn-group">
@@ -1363,10 +1378,10 @@
 
                             <!-- Benefits List -->
                             <div class="spotlight-benefits-grid">
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Increased walking velocity & stride length</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Dramatically lowered fall risk at home</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Improved upper extremity independence</div>
-                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Compassionate family & caregiver guidance</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Improved walking speed & stride</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Lower fall risk in daily movement</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Greater upper-body independence</div>
+                                <div class="spotlight-benefit-item"><i class="fas fa-circle-check"></i> Family & caregiver support plans</div>
                             </div>
 
                             <div class="spotlight-btn-group">
@@ -1479,9 +1494,9 @@
                             <span class="equipment-tag">Gait & Mobility</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">AlterG Anti-Gravity Treadmill</h3>
+                            <h3 class="equipment-title">AlterG Gravity Treadmill</h3>
                             <p class="equipment-caption">
-                                Differential air pressure unweighs body mass by up to 80%, permitting early pain-free walking and post-surgical running mechanics.
+                                Differential air pressure unweighs up to 80% of body mass for early pain-free walking and gait recovery.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-gauge-high"></i> Zero-Impact Loading</span>
@@ -1497,13 +1512,13 @@
                             <span class="equipment-tag">Spine Care</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">Computerized Spinal Decompression</h3>
+                            <h3 class="equipment-title">Spinal Decompression Unit</h3>
                             <p class="equipment-caption">
-                                Precision robotic traction system calibrated to gently separate compressed vertebrae, drawing herniated disc material back into place.
+                                Precision robotic traction gently separates compressed vertebrae to relieve herniated disc nerve pressure.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-microchip"></i> Digital Load Sensor</span>
-                                <span><i class="fas fa-circle-check"></i> Non-Invasive Disc Care</span>
+                                <span><i class="fas fa-circle-check"></i> Non-Invasive Care</span>
                             </div>
                         </div>
                     </div>
@@ -1515,9 +1530,9 @@
                             <span class="equipment-tag">Hydrotherapy</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">Therapeutic Hydrotherapy Suite</h3>
+                            <h3 class="equipment-title">Aquatic Hydrotherapy Suite</h3>
                             <p class="equipment-caption">
-                                Temperature-regulated aquatic resistance basin designed for buoyant, zero-impact joint mobility and severe arthritis management.
+                                Temperature-regulated warm water resistance basin built for zero-impact mobility and arthritis relief.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-water"></i> 34°C Heated Flow</span>
@@ -1533,9 +1548,9 @@
                             <span class="equipment-tag">Tissue Repair</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">Multi-Frequency Electrotherapy</h3>
+                            <h3 class="equipment-title">Multi-Wave Electrotherapy</h3>
                             <p class="equipment-caption">
-                                High-frequency therapeutic sound waves and electrical stimulation to accelerate deep soft tissue remodeling and mitigate inflammation.
+                                Therapeutic sound waves and electrical pulses speed deep soft-tissue remodeling and calm inflammation.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-wave-square"></i> Multi-Waveform</span>
@@ -1551,9 +1566,9 @@
                             <span class="equipment-tag">Biomechanics</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">3D Kinematic Gait & Motion Studio</h3>
+                            <h3 class="equipment-title">3D Kinematic Gait Studio</h3>
                             <p class="equipment-caption">
-                                Synchronized high-speed sensor cameras measuring joint angles, ground reaction forces, and asymmetry during running and jumping.
+                                Synchronized high-speed sensor cameras measure joint angles, ground forces, and running stride balance.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-video"></i> 240 FPS Multi-Angle</span>
@@ -1569,9 +1584,9 @@
                             <span class="equipment-tag">Conditioning</span>
                         </div>
                         <div class="equipment-content">
-                            <h3 class="equipment-title">Medical Pneumatic Resistance Gym</h3>
+                            <h3 class="equipment-title">Pneumatic Resistance Gym</h3>
                             <p class="equipment-caption">
-                                Keiser pneumatic resistance technology providing smooth, continuous muscular load without dangerous inertia or joint strain spikes.
+                                Keiser pneumatic resistance delivers smooth, continuous muscle loading without sharp joint stress spikes.
                             </p>
                             <div class="equipment-spec-footer">
                                 <span><i class="fas fa-wind"></i> Pneumatic Piston</span>
